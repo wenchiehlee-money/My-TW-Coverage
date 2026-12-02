@@ -3,8 +3,8 @@
 ## 業務簡介
 **板塊:** Industrials
 **產業:** Electrical Equipment & Parts
-**市值:** 58,256 百萬台幣
-**企業價值:** 48,901 百萬台幣
+**市值:** 60,733 百萬台幣
+**企業價值:** 47,192 百萬台幣
 
 AES-KY (6781) 為[[新普科技]]子公司，台灣AI [[BBU]]龍頭。已打入[[AWS]]、[![Meta](https://img.shields.io/badge/Meta-blue)](META_Meta.md)、[![Microsoft](https://img.shields.io/badge/Microsoft-blue)](MSFT_Microsoft.md) 三大CSP (經 [![NVIDIA](https://img.shields.io/badge/NVIDIA-blue)](NVDA_NVIDIA.md) [[GB200]])。2025年營收160億+。電芯來自[[Panasonic]]。另供歐洲[[電動自行車]]。
 
@@ -22,10 +22,10 @@ AES-KY (6781) 為[[新普科技]]子公司，台灣AI [[BBU]]龍頭。已打入[
 - [[Panasonic]]; [[新普科技]] (母)
 
 ## 財務概況 (單位: 百萬台幣, 只有 Margin 為 %)
-### 估值指標 (股價 $682.00 as of 2026-12-02 | TTM 截至 2026-09-30 | Forward 預估至 2026-12-31)
+### 估值指標 (股價 $711.00 as of 2026-12-01 | TTM 截至 2026-09-30 | Forward 預估至 2026-12-31)
 | P/E (TTM) | Forward P/E | P/S (TTM) |  P/B | EV/EBITDA |
 |-----------|-------------|-----------|------|-----------|
-|     16.14 |       11.27 |      3.06 | 3.13 |      9.57 |
+|     16.82 |       11.74 |      3.19 | 3.26 |      9.24 |
 
 ### 年度關鍵財務數據 (近 3 年)
 |                         |   2025-12-31 |   2024-12-31 |   2023-12-31 |
