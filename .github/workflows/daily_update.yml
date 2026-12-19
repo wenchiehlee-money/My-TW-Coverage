@@ -25,6 +25,7 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v7
         with:
+          fetch-depth: 32
           # Pushes made with the default GITHUB_TOKEN don't trigger other
           # workflows' `on: push` (GitHub's anti-recursion rule), which would
           # silently stop sync_to_googlealertmanager.yml from ever firing.
@@ -250,28 +251,8 @@ jobs:
             echo "cached_company_markdown=$(git diff --cached --name-only -- output/themes/company | wc -l)"
           } >> "$GITHUB_STEP_SUMMARY"
           if ! git diff --cached --quiet; then
-            git commit -m "Auto-update financial data, valuation, and generated indexes"
-            pushed=false
-            for attempt in 1 2 3 4 5; do
-              if git push; then
-                pushed=true
-                break
-              fi
-              echo "Push rejected (attempt $attempt/5); refreshing from latest master..."
-              git fetch origin master
-              git reset --mixed origin/master
-              git add .
-              if git diff --cached --quiet; then
-                pushed=true
-                break
-              fi
-              git commit -m "Auto-update financial data, valuation, and generated indexes"
-              sleep 5
-            done
-            if [ "$pushed" != true ]; then
-              echo "Unable to push generated artifacts after 5 attempts." >&2
-              exit 1
-            fi
+            test "$GITHUB_REF" = refs/heads/master
+            python3 scripts/retain_output.py --publish
           else
             echo "No changes to commit."
           fi
