@@ -1,0 +1,93 @@
+# 6933_AMAX-KY
+
+## 業務簡介
+**板塊:** Technology
+**產業:** Computer Hardware
+**市值:** 10,860 百萬台幣
+**企業價值:** 11,059 百萬台幣
+
+艾瑪斯科技控股 (6933，AMAX-KY) 是一家在全球 AI 伺服器與超級電腦運算 (HPC) 領域扮演系統建置關鍵要角的企業，背後擁有 [![鴻海](https://img.shields.io/badge/%E9%B4%BB%E6%B5%B7-blue)](2317_%E9%B4%BB%E6%B5%B7.md) 集團約 25% 的強大股權支持。總部位於美國矽谷，為 [![NVIDIA](https://img.shields.io/badge/NVIDIA-blue)](NVDA_NVIDIA.md) 精英合作夥伴。當 [![NVIDIA](https://img.shields.io/badge/NVIDIA-blue)](NVDA_NVIDIA.md) 或 [![AMD](https://img.shields.io/badge/AMD-blue)](AMD_AMD.md) 推出極致效能的高階 AI 晶片時，如何將這些發熱怪獸組裝成一整座液冷超級電腦機櫃 (Rack)，正是 AMAX 的核心競爭力。
+
+AMAX 不僅負責高密度伺服器的硬體組裝設計，更提供從「空冷」到最先進「[[液冷]] (Liquid Cooling) 整機櫃」的客製化散熱與系統解決方案，深受歐美 [![資料中心](https://img.shields.io/badge/%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83-green)](../themes/%E8%B3%87%E6%96%99%E4%B8%AD%E5%BF%83.md) 與頂尖研究機構的重用。客戶包含全球知名半導體設備光刻機大廠 [![ASML](https://img.shields.io/badge/ASML-blue)](ASML_ASML.md)，是 AI 算力軍備競賽的超級「系統整合軍火商」。
+
+## 供應鏈位置
+**上游 (AI 處理器與伺服器零組件):**
+- **AI 晶片:** [![NVIDIA](https://img.shields.io/badge/NVIDIA-blue)](NVDA_NVIDIA.md) — 最高階 GPU (H100/H200/B200)
+- **處理器:** [![AMD](https://img.shields.io/badge/AMD-blue)](AMD_AMD.md)、[![Intel](https://img.shields.io/badge/Intel-blue)](INTC_Intel.md) — 伺服器級 CPU
+- **記憶體/儲存:** 大容量 [![DRAM/記憶體](https://img.shields.io/badge/DRAM%2F%E8%A8%98%E6%86%B6%E9%AB%94-green)](../themes/DRAM.md)、[![DRAM/記憶體](https://img.shields.io/badge/DRAM%2F%E8%A8%98%E6%86%B6%E9%AB%94-green)](../themes/DRAM.md)、SSD 儲存陣列
+- **散熱:** [[液冷]]散熱管線/幫浦及無塵機櫃
+
+**中游 (AI HPC 系統整合):**
+- **系統組裝:** **AMAX** (AI 高效能運算集群 Cluster 設計)
+- **液冷方案:** **AMAX** (整機櫃高密度液冷散熱解決方案)
+- **客製服務:** **AMAX** (從空冷到浸沒式液冷之客製化組裝)
+
+**下游 (全球 AI 算力需求端):**
+- **半導體設備:** [![ASML](https://img.shields.io/badge/ASML-blue)](ASML_ASML.md) — 全球光刻機霸主之 HPC 運算需求
+- **雲端 CSP:** 全球頂級雲端服務提供商 AI 資料中心
+- **研究機構:** 各國政府高效能運算實驗室
+- **大股東協同:** [![鴻海](https://img.shields.io/badge/%E9%B4%BB%E6%B5%B7-blue)](2317_%E9%B4%BB%E6%B5%B7.md) — 零組件採購與技術協同
+
+## 主要客戶及供應商
+### 主要客戶
+- **半導體設備:** [![ASML](https://img.shields.io/badge/ASML-blue)](ASML_ASML.md) — 全球光刻機霸主之 HPC 運算需求
+- **雲端 CSP:** 歐美大型 AI 算力中心科技巨頭
+- **研究機構:** 各國政府高效能運算實驗室
+- **AI 新創:** 矽谷 AI 晶片公司及自動駕駛新創
+
+### 主要供應商
+- **AI 晶片:** [![NVIDIA](https://img.shields.io/badge/NVIDIA-blue)](NVDA_NVIDIA.md) — 最高階 GPU 供應 (精英合作夥伴)
+- **處理器:** [![AMD](https://img.shields.io/badge/AMD-blue)](AMD_AMD.md)、[![Intel](https://img.shields.io/badge/Intel-blue)](INTC_Intel.md) — 伺服器級 CPU
+- **大股東:** [![鴻海](https://img.shields.io/badge/%E9%B4%BB%E6%B5%B7-blue)](2317_%E9%B4%BB%E6%B5%B7.md) — 約 25% 股權，深度供應鏈零組件採購與技術協同
+- **液冷設備:** 液冷散熱管線/幫浦及機櫃專業廠
+
+## 核心競爭力
+- 艾瑪斯科技控股 (6933，AMAX-KY) 是一家在全球 AI 伺服器與超級電腦運算 (HPC) 領域扮演系統建置關鍵要角的企業，背後擁有 [![鴻海](https://img.shields.io/badge/%E9%B4%BB%E6%B5%B7-blue)](2317_%E9%B4%BB%E6%B5%B7.md) 集團約 25% 的強大股權支持。總部位於美國矽谷，為 [![NVIDIA](https://img.shields.io/badge/NVIDIA-blue)](NVDA_NVIDIA.md) 精英合作夥伴。當 [![NVIDIA](https://img.shields.io/badge/NVIDIA-blue)](NVDA_NVIDIA.md) 或 [![AMD](https://img.shields.io/badge/AMD-blue)](AMD_AMD.md) 推出極致效能的高階 AI 晶片時，如何將這些發熱怪獸組裝成一整座液冷超級電腦機櫃 (Rack)，正是 AMAX 的核心競爭力。
+
+## 競爭定位補充
+- 艾瑪斯科技控股 (6933，AMAX-KY) 是一家在全球 AI 伺服器與超級電腦運算 (HPC) 領域扮演系統建置關鍵要角的企業，背後擁有 [![鴻海](https://img.shields.io/badge/%E9%B4%BB%E6%B5%B7-blue)](2317_%E9%B4%BB%E6%B5%B7.md) 集團約 25% 的強大股權支持。總部位於美國矽谷，為 [![NVIDIA](https://img.shields.io/badge/NVIDIA-blue)](NVDA_NVIDIA.md) 精英合作夥伴。當 [![NVIDIA](https://img.shields.io/badge/NVIDIA-blue)](NVDA_NVIDIA.md) 或 [![AMD](https://img.shields.io/badge/AMD-blue)](AMD_AMD.md) 推出極致效能的高階 AI 晶片時，如何將這些發熱怪獸組裝成一整座液冷超級電腦機櫃 (Rack)，正是 AMAX 的核心競爭力。
+
+## 財務概況 (單位: 百萬台幣, 只有 Margin 為 %)
+### 估值指標 (股價 $255.00 as of 2026-12-18 | TTM 截至 2026-09-30 | Forward 預估至 2026-12-31)
+| P/E (TTM) | Forward P/E | P/S (TTM) |  P/B | EV/EBITDA |
+|-----------|-------------|-----------|------|-----------|
+|     17.45 |         N/A |      1.04 | 4.30 |     11.99 |
+
+### 年度關鍵財務數據 (近 3 年)
+|                         |   2025-12-31 |   2024-12-31 |   2023-12-31 |
+|:------------------------|-------------:|-------------:|-------------:|
+| Revenue                 |      6986.78 |      5492.39 |      6077.30 |
+| Gross Profit            |       872.18 |       739.90 |       990.22 |
+| Gross Margin (%)        |        12.48 |        13.47 |        16.29 |
+| Selling & Marketing Exp |       252.35 |       266.94 |       288.07 |
+| R&D Exp                 |       156.80 |       130.16 |       131.79 |
+| General & Admin Exp     |       220.65 |       209.37 |       242.52 |
+| Operating Income        |       242.38 |       133.42 |       327.84 |
+| Operating Margin (%)    |         3.47 |         2.43 |         5.39 |
+| Net Income              |       213.00 |       163.91 |       253.48 |
+| Net Margin (%)          |         3.05 |         2.98 |         4.17 |
+| Op Cash Flow            |     -1017.78 |      1082.24 |       251.83 |
+| Investing Cash Flow     |         5.76 |       -28.86 |       -83.59 |
+| Financing Cash Flow     |       323.58 |      -394.64 |       487.33 |
+| CAPEX                   |       -58.67 |       -22.31 |       -19.54 |
+
+### 季度關鍵財務數據 (近 4 季)
+|                         |   2026-09-30 |   2026-06-30 |   2026-03-31 |   2025-12-31 |
+|:------------------------|-------------:|-------------:|-------------:|-------------:|
+| Revenue                 |      4223.67 |      2666.58 |      1820.47 |      1747.99 |
+| Gross Profit            |       610.67 |       585.31 |       249.04 |       249.84 |
+| Gross Margin (%)        |        14.46 |        21.95 |        13.68 |        14.29 |
+| Selling & Marketing Exp |        90.42 |        79.43 |        63.16 |        68.21 |
+| R&D Exp                 |        70.45 |        60.87 |        52.87 |        47.35 |
+| General & Admin Exp     |        77.20 |        65.78 |        57.31 |        60.99 |
+| Operating Income        |       372.60 |       379.23 |        75.69 |        73.28 |
+| Operating Margin (%)    |         8.82 |        14.22 |         4.16 |         4.19 |
+| Net Income              |       304.25 |       225.75 |        46.57 |        57.23 |
+| Net Margin (%)          |         7.20 |         8.47 |         2.56 |         3.27 |
+| Op Cash Flow            |       492.83 |       -20.04 |      -360.07 |      -274.12 |
+| Investing Cash Flow     |        -9.42 |      -107.58 |       -19.25 |       109.90 |
+| Financing Cash Flow     |        91.15 |       -12.47 |       601.44 |       163.03 |
+| CAPEX                   |       -31.68 |       -30.15 |       -19.25 |       -13.53 |
+## Chart
+
+![Dynamic valuation box](../../dynamic_valuation_box/6933_dynamic_valuation_box_3y.svg)

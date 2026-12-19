@@ -1,0 +1,43 @@
+# 5284 - jpp-KY
+
+## 業務簡介
+**板塊:** Technology
+**產業:** Electronic Components
+**市值:** 8,382 百萬台幣
+**企業價值:** 8,571 百萬台幣
+
+經寶精密控股（jpp-KY, 5284）成立於1998年，總部位於泰國，為泰國最大的精密金屬鈑金加工廠。專注於「少量多樣、高客製化」的利基市場。產品應用領域涵蓋航太（駕駛艙航電機構件）、通訊（[[伺服器]]機櫃、4G/[![5G](https://img.shields.io/badge/5G-green)](../themes/5G.md) 基地台機殼）、電子、綠能及醫療設備。近年受惠於[[AI[[伺服器]]]]需求，成功切入液冷[[散熱]]機櫃及分歧管等關鍵組件供應鏈。公司亦透過併購法國精密加工廠，深入空中巴士（Airbus）供應鏈。
+
+## 供應鏈位置
+jpp-KY位於金屬機構件供應鏈的中游製造端，具備從設計、雷射切割、沖壓、焊接、表面處理到組裝的垂直整合能力。
+- **上游:** 鋁、銅、鋼等金屬原物料供應商。
+- **中游:** jpp-KY（經寶精密）及其子公司（如法國ADB, LUTEC, Spem Aero, ADE）。
+- **下游:** 
+    - **航太:** 空中巴士（Airbus）、Thales、Safran。
+    - **通訊/AI:** [[雲端服務]]供應商（[![Hyperscalers](https://img.shields.io/badge/Hyperscalers-green)](../themes/Hyperscalers.md)，如 [![Google](https://img.shields.io/badge/Google-blue)](GOOGL_Google.md), [![Microsoft](https://img.shields.io/badge/Microsoft-blue)](MSFT_Microsoft.md), AWS）、[[伺服器]]品牌廠、電信設備商。
+    - **其他:** 飲料販賣機運營商（TaoBin）、醫療設備廠。
+
+## 主要客戶及供應商
+### 其他關係
+- **航太:** Airbus (Tier 1供應商), Thales, Safran, Dassault (透過併購切入).
+- **通訊/AI:** [![Microsoft](https://img.shields.io/badge/Microsoft-blue)](MSFT_Microsoft.md), AWS, [![Google](https://img.shields.io/badge/Google-blue)](GOOGL_Google.md) (機櫃、液冷組件), 日本[[散熱]]大廠。
+- **其他:** Forth Corporation (泰國TaoBin母公司).
+- **主要供應商:** 金屬材料供應商（多為國際或當地合格供應商）。
+
+## 核心競爭力
+- 經寶精密控股（jpp-KY, 5284）成立於1998年，總部位於泰國，為泰國最大的精密金屬鈑金加工廠。專注於「少量多樣、高客製化」的利基市場。產品應用領域涵蓋航太（駕駛艙航電機構件）、通訊（[[伺服器]]機櫃、4G/[![5G](https://img.shields.io/badge/5G-green)](../themes/5G.md) 基地台機殼）、電子、綠能及醫療設備。近年受惠於[[AI[[伺服器]]]]需求，成功切入液冷[[散熱]]機櫃及分歧管等關鍵組件供應鏈。公司亦透過併購法國精密加工廠，深入空中巴士（Airbus）供應鏈。
+
+## 財務概況 (單位: 百萬台幣, 只有 Margin 為 %)
+### 估值指標 (股價 $152.00 as of 2026-12-18 | TTM 截至 2026-09-30 | Forward 預估至 2026-12-31)
+| P/E (TTM) | Forward P/E | P/S (TTM) |  P/B | EV/EBITDA |
+|-----------|-------------|-----------|------|-----------|
+|      9.60 |        7.44 |      1.80 | 1.84 |      6.19 |
+
+### 年度關鍵財務數據 (近 3 年)
+無可用數據。
+
+### 季度關鍵財務數據 (近 4 季)
+無可用數據。
+## Chart
+
+![Dynamic valuation box](../../dynamic_valuation_box/5284_dynamic_valuation_box_3y.svg)
