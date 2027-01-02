@@ -1,5 +1,11 @@
 # Taiwan Stock Coverage Database
 
+## 入口
+
+[專案索引](MASTER_INDEX.md) · [資料目錄](data) · [產業關聯](network)
+
+## 專案說明
+
 A structured equity research database covering **1,735 Taiwan-listed companies** (TWSE + OTC) across **99 industry sectors**. Each report contains a business overview, supply chain mapping, customer/supplier relationships, and financial data — all cross-referenced through **4,900+ wikilinks** that form a searchable knowledge graph.
 
 ## Why This Exists
